@@ -1,0 +1,1650 @@
+
+    <!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>AkaRa Digital | Digital Marketing & Branding Agency</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <!--Color Switcher Mockup-->
+    <link href="https://akaradigital.com/wp-content/themes/akara/css/color-switcher-design.css" rel="stylesheet">
+    <!-- Color Themes -->
+    <link id="theme-color-file" href="https://akaradigital.com/wp-content/themes/akara/css/color-themes/default-color.css" rel="stylesheet">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+    <!-- Responsive -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <!-- Stylesheets -->
+    <link href="https://akaradigital.com/wp-content/themes/akara/css/bootstrap.css" rel="stylesheet">
+    <link href="https://akaradigital.com/wp-content/themes/akara/css/style.css" rel="stylesheet">
+	    <link href="css/module-css/about.css" rel="stylesheet">
+		    <link href="https://akaradigital.com/wp-content/themes/akara/css/project.css" rel="stylesheet">
+
+
+    <link href="https://akaradigital.com/wp-content/themes/akara/css/responsive.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- 	<link rel="stylesheet" href="/style.css"> -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<style>
+	.main-header-three__logo-box  {
+   bottom:50px;
+		position:relative;
+		left:-200px;
+}
+	.main-header .main-menu .navigation>li>a {
+    position: relative;
+    display: block;
+    text-align: center;
+    line-height: 30px;
+    font-weight: 400;
+    padding: 21px 0px;
+    color: #fff;
+    font-size: 18px;
+    text-transform: uppercase;
+    transition: all 500ms ease;
+    -moz-transition: all 500ms ease;
+    -webkit-transition: all 500ms ease;
+    -ms-transition: all 500ms ease;
+    -o-transition: all 500ms ease;
+}
+	
+	.main-menu__call-number a {
+    color: #fff;
+    -webkit-transition: all 500ms ease;
+    transition: all 500ms ease;
+}
+	.main-menu__call-sub-title {
+    font-size: 12px;
+    color: #fff;
+    line-height: 12px;
+    letter-spacing: -0.48px;
+}
+	.main-menu-two__box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    bottom: 30px;
+    position: relative;
+}
+	.main-header-three.fixed-header {
+    position: fixed !important;
+    left: 0px;
+    top: 0px;
+    right: 0px;
+    background-color: #000;
+    animation-name: menu_sticky;
+    animation-duration: 0.60s;
+    animation-timing-function: ease-out;
+    transition: all .25s ease-in-out;
+}
+	.banner-two {
+    position: relative;
+    display: block;
+    padding: 80px 0 450px;
+    z-index: 1;
+		
+		
+}
+	.about-two {
+    position: relative;
+    display: block;
+		padding:60px 0px 100px;
+}
+.section-title__title {
+    position: relative;
+    display: block;
+    color: var(--thm-black);
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 75px;
+    letter-spacing: -2.4px;
+    text-transform: capitalize;
+    margin-top: 7px;
+}
+	.services-three {
+    position: relative;
+    display: block;
+    padding: 50px 0 0;
+    z-index: 2;
+}
+	
+	.blog-three {
+    position: relative;
+    display: block;
+    padding: 0px 0 50px;
+    z-index: 1;
+}
+	.footer-widget-two__contact-list .icon span {
+    position: relative;
+    display: inline-block;
+    font-size:20px;
+    color: var(--thm-base);
+}
+	.page-header {
+    position: relative;
+    display: block;
+    padding: 100px 0 110px;
+    z-index: 1;
+}
+	.banner-img {
+    position: relative;
+    display: block;
+    margin-top: -430px;
+    z-index: 2;
+    background-color: #000;
+}
+	.details__middle{
+		margin-bottom:30px;
+	}
+		.about-one{
+    padding: 90px 0;
+}
+	.about-one h2{
+		font-size:40px;
+		padding:15px 0 0 0;
+	}
+	.about-one h3{
+		padding: 15px 0 10px 0;
+	}
+	.about-one strong{
+		padding-left:0;font-weight: 500;
+		color:var(--thm-black);
+	}
+	.about-one h6, ul, li
+	{padding-left:0}
+	.about-one h6{padding-bottom:8px}
+	.about-founder {
+	padding: 50px 0 0px;
+}
+	
+.main-header-three {
+    position: relative;
+    display: block;
+    background-color: #000;
+    transition: all 500ms ease;
+    z-index: 999;
+	height:170px !important;
+}
+	.page-header {
+    position: relative;
+    display: block;
+    padding: 350px 0 110px;
+    z-index: 1;
+    /* top: 20px; */
+}
+	.speaker-details .name {
+    font-size: 18px;
+    line-height: 1em;
+    color: var(--thm-black);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+	.speaker-info-list {
+    margin-top: 10px;
+}
+	.blog-three__single:hover .blog-three__content {
+    border: 1px solid var(--thm-black);
+}
+	.blog-three__content::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-bottom-right-radius: 45px;
+    transform: scaleY(0.0) rotateX(0deg);
+    -webkit-transition: all 0.2s linear;
+    -o-transition: all 0.2s linear;
+    transition: all 0.2s linear;
+    z-index: -1;
+}
+	.team-two {
+    position: relative;
+    display: block;
+    padding: 20px 0 0px;
+    z-index: 1;
+}
+.banner-two__top-title {
+    font-size: 58px;
+    line-height: 118px;
+    color: #fff;
+	top: 70px;
+    left: 50px;
+    font-weight: 700;
+    letter-spacing: -4.32px;
+}
+	
+element.style {
+}
+.swiper-button-prev, .swiper-rtl .swiper-button-next {
+    left: var(--swiper-navigation-sides-offset, 10px);
+    right: auto;
+}
+.swiper-button-next, .swiper-button-prev {
+    position: absolute;
+    top: var(--swiper-navigation-top-offset, 50%);
+    width: calc(var(--swiper-navigation-size) / 44 * 27);
+    height: var(--swiper-navigation-size);
+    margin-top: calc(0px - (var(--swiper-navigation-size) / 2));
+    z-index: 10;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+	font-weight:bold;
+}
+	.banner-two__top-text {
+    font-size: 18px;
+    color: var(--thm-white);
+    line-height: 30px;
+    letter-spacing: -0.72px;
+    width: 110%;
+}
+	.team-two__title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 30px;
+    letter-spacing: -0.96px;
+}
+	.team-two__sub-title {
+    letter-spacing: -0.64px;
+    margin-top: 3px;
+    -webkit-transition: all 500ms ease;
+    transition: all 500ms ease;
+    font-size: 14px;
+}
+	.contact-page {
+    position: relative;
+    display: block;
+     padding:10px; 
+    z-index: 1;
+}
+	.blog-three__title {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 34px;
+    letter-spacing: -0.96px;
+    border-top: 2px solid #D9D9D9;
+    padding-top: 17px;
+    margin-top: 22px;
+    margin-bottom: 12px;
+    position: relative;
+    display: block;
+    -webkit-transition: all 500ms ease;
+    transition: all 500ms ease;
+}
+	.team-two__img {
+    position: relative;
+    display: block;
+    border-radius: 150px 150px 150px 150px;
+    overflow: hidden;
+}
+	
+
+		.team-two__content h3,
+.team-two__content p :: before {
+    color: #fff !important;
+}
+	.banner-two__top-text-box {
+    position: relative;
+    display: block;
+    max-width: 470px;
+    width: 100%;
+    border-left: 1px solid #fff;
+    padding-left: 25px;
+    margin-left: 70px;
+}
+	.about-two__user-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 90px;
+    width: 85px;
+    background-color: var(--thm-base);
+    font-size: 14px;
+    color: var(--thm-white);
+    font-weight: 500;
+    letter-spacing: -0.64px;
+    line-height: 20px;
+    border-top-right-radius: 0;
+}
+	.team-two__single:hover .team-two__title,
+.team-two__single:hover .team-two__sub-title {
+    color: #fff !important;
+}
+	.site-footer-two__social a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    background-color: var(--thm-base);
+    border-radius: 50%;
+    font-size: 17px;
+    color: var(--thm-white);
+    overflow: hidden;
+    -webkit-transition: all 500ms ease;
+    transition: all 500ms ease;
+    z-index: 1;
+}
+	@media (max-width: 991px) {
+		.main-header-three__logo-box {
+    bottom: 80px;
+    position: relative;
+    left: 130px;
+}
+	}
+	
+	
+
+
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .banner-two__top-title {
+       font-size: 35px;
+   line-height: 50px;
+       
+        top: -75px;
+    
+    left: 10px;
+    
+    letter-spacing: 1.32px;
+    }
+
+    .banner-two__bottom-title {
+        
+		   font-size: 35px !important;
+    color: #fff;
+    left: 10px !important;
+    font-weight: 700;
+    letter-spacing: 1.32px;
+    }
+	
+	.banner-two__bottom-title span{
+		   font-size: 35px !important;
+		 letter-spacing: 1.32px;
+		bottom:0px !important;
+		position:relative;
+	}
+
+   
+    .banner-two__top-text {
+        font-size: 16px;
+    line-height: 30px;
+    letter-spacing: -0.72px;
+    width: 85%;
+		
+    }
+}
+	@media only screen and (max-width: 767px) {
+    .banner-two__top-text-box {
+        margin-left: 0;
+        margin-top: -60px;
+    }
+}
+	
+	
+	.scroll-content {
+    height: 250px; /* Adjust as needed */
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+/* Custom Scrollbar */
+.scroll-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.scroll-content::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.scroll-content::-webkit-scrollbar-thumb {
+    background: #F75604;
+    border-radius: 10px;
+}
+
+.scroll-content::-webkit-scrollbar-thumb:hover {
+    background: #d94c04;
+}
+	.project-details__content-points p {
+     font-size: 15px; 
+     font-weight: 500; 
+    line-height: 30px;
+    letter-spacing: -0.8px;
+    text-transform: capitalize;
+     color:grey; 
+}
+	.project-details__content-points p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: -0.8px;
+    text-transform: capitalize;
+    color: grey;
+}
+
+	</style>
+</head>
+
+<body>
+	
+	
+
+    <div class="page-wrapper">
+<!-- Cursor -->
+		<div class="cursor"></div>
+		<div class="cursor-follower"></div>
+      
+
+        <!-- Main Header -->
+<header class="main-header main-header-three" style="">            
+	<div class="main-header-three__wrap">
+                <!-- Main Header Lower Start -->
+                <div class="main-header-three__lower">
+                    <div class="container">
+                        <div class="main-header-three__lower-inner">
+                            <!-- Logo Box -->
+                            <div class="main-header-three__logo-box">
+                                <a href="https://akaradigital.com/" style=" position: relative; margin-top: 50px;"><img src="https://akaradigital.com/wp-content/uploads/2026/06/a3.png" alt=""></a>
+                            </div>
+                            <div class="main-menu-two__box">
+                                <div class="main-menu-two__nav-outer-box">
+                                    <div class="nav-outer">
+                                        <!-- Main Menu -->
+                                        <nav class="main-menu show navbar-expand-md">
+                                            <div class="navbar-header">
+                                                <button class="navbar-toggler" type="button" data-toggle="collapse"
+                                                    data-target="#navbarSupportedContent"
+                                                    aria-controls="navbarSupportedContent" aria-expanded="false"
+                                                    aria-label="Toggle navigation">
+                                                    <span class="icon-bar"></span>
+                                                    <span class="icon-bar"></span>
+                                                    <span class="icon-bar"></span>
+                                                </button>
+                                            </div>
+
+                                            <div class="navbar-collapse collapse" id="navbarSupportedContent">
+                                               <ul class="navigation">
+													<li><a href="https://akaradigital.com/">Home</a>
+													
+													</li>
+													
+													<li class="dropdown"><a href="#">About us</a>
+														<ul>
+															<li><a href="https://akaradigital.com/about-us/#what-we-are">What we are </a></li>
+															<li><a href="https://akaradigital.com/about-us/#vision-mission">Vision & Mission </a></li>
+															<li><a href="https://akaradigital.com/about-us/#meat-our-creative-team">Meet Our Creative Team</a></li>
+															<li><a href="https://akaradigital.com/about-us/#about-founder">About Founder: </a></li>
+														</ul>
+													</li>
+												   <li class="dropdown"><a href="#">Our Services</a>
+														<ul>
+															<li><a href="https://akaradigital.com/digital-marketing-solutions/">Digital Marketing Solutions </a></li>
+															<li><a href="https://akaradigital.com/content-brand-communications/">Content & Brand Communications </a></li>
+															<li><a href="https://akaradigital.com/social-media-management/">Social Media Management</a></li>
+															<li><a href="https://akaradigital.com/creative-design-visual-branding/">Creative Design & Visual Branding</a></li>
+														   <li><a href="https://akaradigital.com/analytics-performance-reporting/">Analytics & Performance Reporting</a></li>
+														</ul>
+													</li>
+													
+													<li><a href="https://akaradigital.com/contact-us/">Contact</a></li>
+												</ul>
+                                            </div>
+                                        </nav>
+                                        <!-- Main Menu End-->
+                                    </div>
+                                    <!-- Mobile Navigation Toggler -->
+                                    <div class="mobile-nav-toggler">
+                                        <i class="fas fa-bars" style="font-size: 30px;
+    color: #fff;"></i>
+                                    </div>
+                                </div>
+                                <!--<div class="main-menu__search-box searcher-toggler-box">
+ <i class="fa-solid fa-search"></i>
+                                
+</div>  -->                         
+
+                            </div>
+                            <div class="main-menu__call" style=" bottom: 30px;
+    position: relative;">
+                                <div class="main-menu__call-icon">
+									<img src="https://akaradigital.com/wp-content/uploads/2026/06/i10.png">
+								</div>
+                                <div class="main-menu__call-content">
+                                    <h5 class="main-menu__call-number"><a href="tel:9972831832">+91 - 9972 831 832</a></h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Main Header Lower End -->
+            </div>
+
+
+            <!-- Mobile Menu  -->
+            <div class="mobile-menu">
+                <div class="menu-backdrop"></div>
+                <div class="close-btn"><i class="fa-solid fa-xmark"></i></div>
+                <nav class="menu-box">
+                    <div class="nav-logo"><a href="https://akaradigital.com/"><img src="https://akaradigital.com/wp-content/uploads/2026/06/a3.png" alt="" title=""></a></div>
+                    <!-- Search -->
+                    <!--<div class="search-box">
+                        <form method="post" action="contact.html">
+                            <div class="form-group">
+                                <input type="search" name="search-field" value="" placeholder="SEARCH HERE" required>
+                                <button type="submit"><span class="icon far fa-search fa-fw"></span></button>
+                            </div>
+                        </form>
+                    </div>-->
+                    <div class="menu-outer">
+                        <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
+                    </div>
+                </nav>
+            </div>
+            <!-- End Mobile Menu -->
+        </header>
+        <!-- End Main Header -->    
+
+	
+
+			<!-- Banner Two Start -->
+		<section class="banner-two">
+			<!--<div class="banner-two__bg" style="background-image: url(https://akaradigital.com/wp-content/uploads/2026/06/banner-two-bg.webp);"></div>-->
+			<div class="banner-two__bg" style="background-color:#F75604"></div>
+			
+			<div class="container">
+				<div class="banner-two__inner">
+					<div class="banner-two__top wow fadeInLeft" data-wow-delay="100ms" data-wow-duration="2500ms">
+						<h2 class="banner-two__top-title">Your Growth Architect in  </h2>
+						<div class="banner-two__top-text-box">
+							<p class="banner-two__top-text" style="text-align:justify">We empowers businesses, startups, and educational institutions to build impactful brands, enhance their digital presence, and achieve sustainable growth through strategic branding, creative design, compelling content, and results-driven digital marketing solutions.</p>
+						</div>
+					</div>
+					<div class="banner-two__bottom">
+						<div class="banner-two__arrow float-bob-y">
+							<a href="#"><i class="fa-solid fa-arrow-down"     style="font-size: 70px;
+    top: 80px;
+    position: relative;color:#fff"></i></a>
+						</div>
+						<h2 class="banner-two__bottom-title wow fadeInRight" data-wow-delay="100ms"
+							data-wow-duration="2500ms" style="font-size:58px;color:#fff;left:240px;">Digital Marketing & Brand   <span style="font-size:58px">Strategy</span> </h2>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Banner Two End -->
+
+
+	<!-- Banner Slider Start -->
+<section class="banner-img">
+    <div class="container">
+        <div class="swiper bannerSlider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <img src="https://akaradigital.com/wp-content/uploads/2026/06/01.png" alt="">
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="https://akaradigital.com/wp-content/uploads/2026/06/02.png" alt="">
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="https://akaradigital.com/wp-content/uploads/2026/06/im3.png" alt="">
+                </div>
+				
+				 <div class="swiper-slide">
+                    <img src="https://akaradigital.com/wp-content/uploads/2026/06/im4.png" alt="">
+                </div>
+				
+				 <div class="swiper-slide">
+                    <img src="https://akaradigital.com/wp-content/uploads/2026/06/im1.png" alt="">
+                </div>
+
+            </div>
+
+            <!-- Navigation -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+<!-- Banner Slider End -->
+
+<!-- Feature Two Start -->
+		<section class="feature-two">
+			<div class="feature-two__inner clearfix marquee_mode">
+				<ul class="feature-two__list clearfix">
+					<li><a href="https://calendly.com/akaradigital-era/30min"><i class="fas fa-play"></i><span>Get Now :</span> Book Appointment:</a></li>
+					<li><a href="https://calendly.com/akaradigital-era/30min"><i class="fas fa-play"></i><span>Get Now :</span> Book Appointment:</a></li>
+					<li><a href="https://calendly.com/akaradigital-era/30min"><i class="fas fa-play"></i><span>Get Now :</span> Book Appointment:</a></li>
+					<li><a href="https://calendly.com/akaradigital-era/30min"><i class="fas fa-play"></i><span>Get Now :</span> Book Appointment:</a></li>
+					<li><a href="https://calendly.com/akaradigital-era/30min"><i class="fas fa-play"></i><span>Get Now :</span> Book Appointment:</a></li>
+				</ul>
+			</div><!-- /.feature-Two__inner -->
+		</section>
+		<!-- Feature Two End -->
+
+
+
+<!-- About Two Start -->
+		<section class="about-two">
+			<div class="container">
+				<div class="row">
+					<div class="col-xl-6">
+						<div class="about-two__left">
+							<div class="section-title text-left">
+								<div class="section-title__tagline-box">
+									<span class="section-title__tagline">. : Digital Marketing & Brand Strategy : .</span>
+								</div>
+								
+							</div>
+							<p class="about-two__text-2">AkaRa Digital is a dynamic Digital Marketing & Brand Strategy, committed entirely to helping you, grow your business and to establish you to  stand out of the box in today's happening digital environment.  </p>
+							<div class="about-two__progress">
+								<div class="about-two__progress-icon">
+									<img src="https://akaradigital.com/wp-content/uploads/2026/06/about-two-progress-icon.webp" alt="">
+								</div>
+								<div class="progress-levels">
+									<!--Skill Box-->
+									<div class="progress-box">
+										<div class="inner count-box">
+											<div class="text">AkaRa Digital</div>
+											<div class="bar">
+												<div class="bar-innner">
+													<div class="skill-percent">
+														<!--<span class="count-text" data-speed="3000"
+															data-stop="89">0</span>
+														<span class="percent">%</span>-->
+													</div>
+													<div class="bar-fill" data-percent="100"></div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="about-two__user-and-btn-box">
+								<div class="about-two__user-box">
+									<div class="about-two__user-img-box">
+										<div class="about-two__user-img">
+											<img src="https://akaradigital.com/wp-content/uploads/2026/06/5-2.png" alt="">
+										</div>
+										<div class="about-two__user-img-shape-1"></div>
+									</div>
+									<div class="about-two__user-content">
+										<h5 class="about-two__user-name">Mrs. L Meenakshi</h5>
+										<p class="about-two__user-sub-title">Founder, Growth & Brand Strategist</p>
+									</div>
+								</div>
+								<div class="about-two__user-btn-box">
+									<a href="https://akaradigital.com/about-us/#about-founder" class="about-two__user-btn">More <br> about us <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-xl-6">
+						<div class="about-two__right wow slideInRight" data-wow-delay="100ms"
+							data-wow-duration="2500ms">
+							<div class="about-two__img-box">
+								<div class="about-two__img">
+									    <img style="border-bottom-left-radius:85px;" src="https://akaradigital.com/wp-content/uploads/2026/06/b1.jpeg" alt="">
+								</div>
+								<div class="about-two__img-two">
+									     <img style="border-bottom-left-radius:105px;" src="https://akaradigital.com/wp-content/uploads/2026/06/b2.jpeg" alt="">
+								</div>
+								<div class="about-one__shape-2 rotateme">
+									<img src="https://akaradigital.com/wp-content/uploads/2026/06/about-one-shape-2.webp" alt="">
+								</div>
+									
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- About Two End -->
+
+		
+
+
+        <!-- Services Three Start -->
+        <section class="services-three" style="background-image: url(https://akaradigital.com/wp-content/themes/akara/images/shapes/team-two-bg.jpg);">
+            <div class="services-three__top">
+                <div class="container">
+                    
+                        
+                            <div class="section-title text-center">
+                    <div class="section-title__tagline-box">
+                        <span class="section-title__tagline">. : WHAT WE’RE OFFERING : .</span>
+                    </div>
+                    <h2 class="section-title__title">Services we’re providing to our customers
+                    </h2>
+                </div>
+					<br><br>
+				<div class="row">
+                        <div class="col-xl-6 col-lg-6">
+                            <div class="services-three__center">
+                                <div class="services-three__nav">
+                                    <div class="swiper-button-prev" id="services-three__swiper-button-next">
+                                        <i class="fas fa-arrow-left" style="font-weight:bold;"></i>
+                                    </div>
+                                    <div class="swiper-button-next" id="services-three__swiper-button-prev">
+                                        <i class="fas fa-arrow-right" style="font-weight:bold;"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="services-three__bottom">
+                <div class="thm-swiper__slider swiper-container services-three__carousel" data-swiper-options='{"spaceBetween": 30, "slidesPerView": 4, 
+				"loop": true,
+				"pagination": {
+					"el": "#testimonial-one-pagination",
+					"type": "bullets",
+					"clickable": true
+					},
+					"navigation": {
+					"nextEl": "#services-three__swiper-button-next",
+					"prevEl": "#services-three__swiper-button-prev"
+					}, 
+					"autoplay": { "delay": 5000 }, 
+					"breakpoints": {
+					"0": {
+						"spaceBetween": 40,
+						"slidesPerView": 1
+					},
+					"375": {
+						"spaceBetween": 40,
+						"slidesPerView": 1
+					},
+					"575": {
+						"spaceBetween": 40,
+						"slidesPerView": 1
+					},
+					"767": {
+						"spaceBetween": 40,
+						"slidesPerView": 2
+					},
+					"991": {
+						"spaceBetween": 40,
+						"slidesPerView": 3
+					},
+					"1199": {
+						"spaceBetween": 40,
+						"slidesPerView": 4
+					},
+					"1350": {
+						"spaceBetween": 40,
+						"slidesPerView": 4
+					}
+				}}'>
+                    <div class="swiper-wrapper">
+                        <!--Services Three Single Start -->
+                        <div class="swiper-slide">
+                            <div class="services-three__single">
+                                <div class="services-three__img-box">
+                                    <div class="services-three__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/1.-Portrait-slide.png" alt="">
+                                    </div>
+                                    <div class="services-three__title-box">
+                                        <h3><a href="https://akaradigital.com/digital-marketing-solutions/">Digital Marketing Solutions</a></h3>
+                                    </div>
+                                    <div class="services-three__hover-content">
+                                        <h3 class="services-three__hover-title"><a href="https://akaradigital.com/digital-marketing-solutions/">Digital Marketing Solutions</a></h3>
+                                        <p class="services-three__hover-text">We offer end-to-end digital marketing strategies tailored to your business goals.                                        </p>
+                                    </div>
+                                    <a href="https://akaradigital.com/digital-marketing-solutions/" class="services-three__hover-btn">Learn
+                                        <br> More<i class="fas fa-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Services Three Single End -->
+                        <!--Services Three Single Start -->
+                        <div class="swiper-slide">
+                            <div class="services-three__single">
+                                <div class="services-three__img-box">
+                                    <div class="services-three__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/2.-Portrait-slide.png" alt="">
+                                    </div>
+                                    <div class="services-three__title-box">
+                                        <h3><a href="https://akaradigital.com/content-brand-communications/">Content & Brand Communications</a></h3>
+                                    </div>
+                                    <div class="services-three__hover-content">
+                                        <h3 class="services-three__hover-title"><a href="https://akaradigital.com/content-brand-communications/">Content & Brand Communications</a></h3>
+                                        <p class="services-three__hover-text">Content is at the heart of every successful brand. We craft compelling, meaningful.
+                                        </p>
+                                    </div>
+                                    <a href="https://akaradigital.com/content-brand-communications/" class="services-three__hover-btn">Learn
+                                        <br> More<i class="fas fa-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Services Three Single End -->
+                        <!--Services Three Single Start -->
+                        <div class="swiper-slide">
+                            <div class="services-three__single">
+                                <div class="services-three__img-box">
+                                    <div class="services-three__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/3.-Portrait-slide.png" alt="">
+                                    </div>
+                                    <div class="services-three__title-box">
+                                        <h3><a href="https://akaradigital.com/social-media-management/">Social Media Management</a></h3>
+                                    </div>
+                                    <div class="services-three__hover-content">
+                                        <h3 class="services-three__hover-title"><a href="https://akaradigital.com/social-media-management/">Social Media Management</a></h3>
+                                        <p class="services-three__hover-text">Build a strong digital presence across platforms with our strategic social media management services.
+                                        </p>
+                                    </div>
+                                    <a href="https://akaradigital.com/social-media-management/" class="services-three__hover-btn">Learn
+                                        <br> More<i class="fas fa-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Services Three Single End -->
+                        <!--Services Three Single Start -->
+                        <div class="swiper-slide">
+                            <div class="services-three__single">
+                                <div class="services-three__img-box">
+                                    <div class="services-three__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/4.-Portrait-slide.png" alt="">
+                                    </div>
+                                    <div class="services-three__title-box">
+                                        <h3><a href="https://akaradigital.com/creative-design-visual-branding/">Creative Design & Visual Branding</a></h3>
+                                    </div>
+                                    <div class="services-three__hover-content">
+                                        <h3 class="services-three__hover-title"><a href="https://akaradigital.com/creative-design-visual-branding/">Creative Design & Visual Branding</a></h3>
+                                        <p class="services-three__hover-text">We bring your brand to life through visually compelling designs that leave a lasting impression.
+                                        </p>
+                                    </div>
+                                    <a href="https://akaradigital.com/creative-design-visual-branding/" class="services-three__hover-btn">Learn
+                                        <br> More<i class="fas fa-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Services Three Single End -->
+						
+						 <!--Services Three Single Start -->
+                        <div class="swiper-slide">
+                            <div class="services-three__single">
+                                <div class="services-three__img-box">
+                                    <div class="services-three__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/5.-Portrait-slide.png" alt="">
+                                    </div>
+                                    <div class="services-three__title-box">
+                                        <h3><a href="https://akaradigital.com/analytics-performance-reporting/">Analytics & Performance Reporting</a></h3>
+                                    </div>
+                                    <div class="services-three__hover-content">
+                                        <h3 class="services-three__hover-title"><a href="https://akaradigital.com/analytics-performance-reporting/">Analytics & Performance Reporting</a></h3>
+                                        <p class="services-three__hover-text">We provide detailed insights and performance analysis to help you make informed decisions 
+                                        </p>
+                                    </div>
+                                    <a href="https://akaradigital.com/analytics-performance-reporting/" class="services-three__hover-btn">Learn
+                                        <br> More<i class="fas fa-arrow-up-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Services Three Single End -->
+						
+						
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Three End -->
+
+   	<!-- Feature Three Start -->
+		<section class="feature-three">
+			<div class="feature-three__inner clearfix marquee_mode">
+				<ul class="feature-three__list clearfix">
+					<li><a href="#">Growth</a></li>
+					<li><a href="#">*</a></li>
+					<li><a href="#">Strategy
+</a></li>
+					<li><a href="#">*</a></li>
+					<li><a href="#">Branding
+</a></li>
+					<li><a href="#">*</a></li>
+					<li><a href="#">Visibility
+
+</a></li>
+										<li><a href="#">*</a></li>
+<li><a href="#">Opportunities</a></li>
+					
+						<li><a href="#">*</a></li>
+					<li><a href="#">Expansion
+</a></li>
+					<li><a href="#">*</a></li>
+					<li><a href="#">Innovation
+
+</a></li>
+										<li><a href="#">*</a></li>
+<li><a href="#">Transformation
+
+</a></li>
+					
+				</ul>
+			</div><!-- /.feature-Three__inner -->
+		</section>
+		<!-- Feature Three End -->
+<!-- Team Section Start -->
+<section class="team-two">
+    <div class="team-two__bg" style="background-image: url('https://akaradigital.com/wp-content/uploads/2026/06/about-three-bg.webp');"></div>
+
+    <div class="container">
+        <div class="section-title text-center">
+            <div class="section-title__tagline-box">
+                <span class="section-title__tagline">. : our team members : .</span>
+            </div>
+            <h2 class="section-title__title">We Bring a Core Team Of Experts World.</h2>
+        </div>
+
+        <div class="row team-row">
+
+            <!-- Team Member 1 -->
+            <div class="team-five-col wow fadeInUp" data-wow-delay="100ms">
+                <div class="team-two__single">
+                    <div class="team-two__img-box">
+                        <div class="team-two__img">
+                            <img src="https://akaradigital.com/wp-content/uploads/2026/06/r1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="team-two__content">
+                        <h3 class="team-two__title">Mrs. L Meenakshi Lakshmanan</h3>
+                        <p class="team-two__sub-title">Founder, Growth & Brand Strategist</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-five-col wow fadeInUp" data-wow-delay="200ms">
+                <div class="team-two__single">
+                    <div class="team-two__img-box">
+                        <div class="team-two__img">
+                            <img src="https://akaradigital.com/wp-content/uploads/2026/06/3-1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="team-two__content">
+                        <h3 class="team-two__title">Mr. T. Balasubramaniam</h3>
+                        <p class="team-two__sub-title">Brand Architect</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-five-col wow fadeInUp" data-wow-delay="300ms">
+                <div class="team-two__single">
+                    <div class="team-two__img-box">
+                        <div class="team-two__img">
+                            <img src="https://akaradigital.com/wp-content/uploads/2026/06/a1-1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="team-two__content">
+                        <h3 class="team-two__title">Mr. Kaaranji Shreedhar</h3>
+                        <p class="team-two__sub-title">Visionary Leader & Strategic Advisor</p>
+                    </div>
+                </div>
+            </div>
+			
+			   <!-- Team Member 5 -->
+            <div class="team-five-col wow fadeInUp" data-wow-delay="500ms">
+                <div class="team-two__single">
+                    <div class="team-two__img-box">
+                        <div class="team-two__img">
+                            <img src="https://akaradigital.com/wp-content/uploads/2026/06/a2-1.jpeg" alt="">
+                        </div>
+                    </div>
+                    <div class="team-two__content">
+                        <h3 class="team-two__title">Mr. K. V. Lakshathipathy</h3>
+                        <p class="team-two__sub-title">Web Strategy Expert</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="team-five-col wow fadeInUp" data-wow-delay="400ms">
+                <div class="team-two__single">
+                    <div class="team-two__img-box">
+                        <div class="team-two__img">
+                            <img src="https://akaradigital.com/wp-content/uploads/2026/06/4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="team-two__content">
+                        <h3 class="team-two__title">Prof. Rajagopal Menon</h3>
+                        <p class="team-two__sub-title">Brand Communication</p>
+                    </div>
+                </div>
+            </div>
+
+         
+
+        </div>
+    </div>
+</section>
+<!-- Team Section End -->
+
+<style>
+/* Five Members in One Row */
+.team-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.team-five-col {
+    width: 20%;
+    padding: 0 10px;
+    margin-bottom: 30px;
+}
+
+.team-two__single {
+    text-align: center;
+    height: 100%;
+}
+
+.team-two__img img {
+    width: 100%;
+    max-width: 220px;
+    margin: 0 auto;
+    display: block;
+}
+
+.team-two__title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+.team-two__sub-title {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .team-five-col {
+        width: 50%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .team-five-col {
+        width: 100%;
+    }
+}
+</style>
+
+       <br><br>
+
+        <!--Brand One Start-->
+        <section class="brand-one brand-two">
+            <div class="container">
+                <div class="brand-one__inner">
+                    <div class="thm-swiper__slider swiper-container" data-swiper-options='{"spaceBetween": 100,
+                    "slidesPerView": 5,
+                    "loop": true,
+                    "navigation": {
+                        "nextEl": "#brand-one__swiper-button-next",
+                        "prevEl": "#brand-one__swiper-button-prev"
+                    },
+                    "autoplay": { "delay": 5000 },
+                    "breakpoints": {
+                        "0": {
+                            "spaceBetween": 30,
+                            "slidesPerView": 2
+                        },
+                        "375": {
+                            "spaceBetween": 30,
+                            "slidesPerView": 2
+                        },
+                        "575": {
+                            "spaceBetween": 30,
+                            "slidesPerView": 3
+                        },
+                        "767": {
+                            "spaceBetween": 50,
+                            "slidesPerView": 4
+                        },
+                        "991": {
+                            "spaceBetween": 50,
+                            "slidesPerView": 5
+                        },
+                        "1199": {
+                            "spaceBetween": 100,
+                            "slidesPerView": 5
+                        }
+                    }}'>
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i1-1.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i1-1.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                          
+                        
+                           <div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i2-1.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i2-1.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+							<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i3.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i3.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								
+							<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i4.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i4.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+							<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i5.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i5.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+							<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i6.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i6.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i7.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i7.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i8.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i8.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i9.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i9.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i11.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i11.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i10-1.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i10-1.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i12.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i12.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i13.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i13.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+							
+								<div class="swiper-slide">
+                                <div class="brand-one__single">
+                                    <div class="brand-one__img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i14.png" alt="">
+                                    </div>
+                                    <div class="brand-one__hover-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/i14.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        
+                            <!-- /.swiper-slide -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--Brand One End-->
+
+       
+        <!-- Blog Three Start -->
+        <section class="blog-three">
+            <div class="container">
+                <div class="section-title text-center">
+                    <div class="section-title__tagline-box">
+                        <span class="section-title__tagline">. : news & article : .</span>
+                    </div>
+                    <h2 class="section-title__title">Browse Our Articles on The <br> Marketing & Growth
+                    </h2>
+                </div>
+                <div class="row">
+                    <!-- Blog Three Single Start -->
+                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="100ms">
+                        <div class="blog-three__single">
+                            <div class="blog-three__img">
+                                <img src="https://akaradigital.com/wp-content/uploads/2026/06/Article-1.png" alt="">
+                                <div class="blog-three__date">
+                                    <p>01</p>
+                                    <span>July</span>
+                                </div>
+                            </div>
+                            <div class="blog-three__content">
+                                <div class="blog-three__user-box">
+                                    <div class="blog-three__user-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/im1.jpeg" alt="">
+                                    </div>
+									
+                                    <div class="blog-three__user-content">
+                                        <p>Prof. Rajagopal Menon</p>
+                                    </div>
+									
+                                </div>
+                               <span style="color:#FF5C00">Upcoming</span>
+                                <h3 class="blog-three__title">Why Digital Marketing Is Essential for Business Growth?</h3>
+                               <!-- <a href="blog-details.html" class="blog-three__btn">Read More&nbsp; <i class="fas fa-arrow-right fa-fw"></i></a>-->
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Blog Three Single End -->
+                    <!-- Blog Three Single Start -->
+                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="200ms">
+                        <div class="blog-three__single">
+                            <div class="blog-three__img">
+                                <img src="https://akaradigital.com/wp-content/uploads/2026/06/Article-2.png" alt="">
+                                <div class="blog-three__date">
+                                    <p>15</p>
+                                    <span>July</span>
+                                </div>
+                            </div>
+                            <div class="blog-three__content">
+                                <div class="blog-three__user-box">
+                                    <div class="blog-three__user-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/im1.jpeg" alt="">
+                                    </div>
+                                    <div class="blog-three__user-content">
+                                        <p>Prof. Rajagopal Menon  </p>
+                                    </div>
+                                </div>
+                                 <span style="color:#FF5C00">Upcoming</span>
+                                <h3 class="blog-three__title">The Power of Branding in a Competitive Marketplace</h3>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Blog Three Single End -->
+                    <!-- Blog Three Single Start -->
+                    <div class="col-xl-4 col-lg-4 wow fadeInUp" data-wow-delay="300ms">
+                        <div class="blog-three__single">
+                            <div class="blog-three__img">
+                                <img src="https://akaradigital.com/wp-content/uploads/2026/06/Article-3.png" alt="">
+                                <div class="blog-three__date">
+                                    <p>25</p>
+                                    <span>July</span>
+                                </div>
+                            </div>
+                            <div class="blog-three__content">
+                                <div class="blog-three__user-box">
+                                    <div class="blog-three__user-img">
+                                        <img src="https://akaradigital.com/wp-content/uploads/2026/06/im1.jpeg" alt="">
+                                    </div>
+                                    <div class="blog-three__user-content">
+                                        <p>Prof. Rajagopal Menon  </p>
+                                    </div>
+                                </div>
+                                <span style="color:#FF5C00">Upcoming</span>
+                                <h3 class="blog-three__title">Social Media Strategies That Drive Business Growth</h3>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Blog Three Single End -->
+                </div>
+            </div>
+        </section>
+        <!-- Blog Three End -->
+
+       
+
+
+<!-- Main Footer Start -->
+        <footer class="main-footer-two main-footer-three">
+            <div class="main-footer-two__bg" style="background-image: url(images/background/main-footer-two-bg.jpg);">
+            </div>
+            <div class="main-footer-two__top">
+                <div class="container">
+                    <div class="main-footer-two__inner">
+                        <div class="row">
+                            <div class="col-xl-5 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="100ms">
+                                <div class="footer-widget-two__column footer-widget-two__about">
+                                    <div class="footer-widget-two__logo">
+                                        <a href="index.html"><img src="images/resource/footer-logo.png" alt=""></a>
+                                    </div>
+                                    <p class="footer-widget-two__about-text" style="text-align:justify">Strategy. Creativity. Growth.<br>
+
+AkaRa Digital helps businesses build strong brands, increase visibility, and drive measurable results through digital marketing, branding, content, and design solutions.</p>
+                                </div>
+                            </div>
+                           
+                            <!--<div class="col-xl-2 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="300ms">
+                                <div class="footer-widget-two__column footer-widget-two__link">
+                                    <div class="footer-widget-two__title-box">
+                                        <h3 class="footer-widget-two__title">Us Links</h3>
+                                    </div>
+                                    <div class="footer-widget-two__link-box">
+                                        <ul class="footer-widget-two__link-list list-unstyled">
+                                            <li><a href="about.html"> <i class="fa-solid fa-play"></i>&nbsp; About</a>
+                                            </li>
+                                            <li><a href="team.html"> <i class="fa-solid fa-play"></i>&nbsp; Meet the
+                                                    Team</a></li>
+                                            <li><a href="projects.html"> <i class="fa-solid fa-play"></i>&nbsp; Our
+                                                    Projects</a></li>
+                                            <li><a href="blog.html"> <i class="fa-solid fa-play"></i>&nbsp; News &
+                                                    Media</a></li>
+                                           
+                                            <li><a href="contact.html"> <i class="fa-solid fa-play"></i>&nbsp;
+                                                    Contact</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>-->
+                            <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="400ms">
+                                <div class="footer-widget-two__column footer-widget-two__contact">
+                                    <div class="footer-widget-two__title-box">
+                                        <h3 class="footer-widget-two__title">Contact Us</h3>
+                                    </div><br>
+                                    <ul class="footer-widget-two__contact-list">
+                                        <li>
+                                            <div class="icon" style="">
+                                              <span><i class="fa-solid fa-location-dot"></i></span>
+                                            </div>
+                                            <div class="text">
+                                                <p style="bottom:30px;position:relative;width: 270px;">No. 222/1, Maragondana Halli, Near G K Meadows Apartments, 
+													Electronic City Phase 1, Bengaluru, Karnataka - 560105</p>
+                                            </div>
+                                        </li>
+                                        <li style="bottom:30px;position:relative;">
+                                            <div class="icon">
+                                                <span><i class="fa-solid fa-phone"></i></span>
+                                            </div>
+                                            <div class="text">
+                                                <p><a href="tel:9972831832">+91-9972 831 832</a></p>
+                                            </div>
+                                        </li>
+                                        <li style="bottom:30px;position:relative;">
+                                            <div class="icon">
+                                                 <span><i class="fa-solid fa-envelope"></i></span>
+                                            </div>
+                                            <div class="text" style="bottom:30px;position:relative;">
+                                                <p>&nbsp;<a href="mailto:meenakshi@akaradigital.com">meenakshi@akaradigital.com</a>&nbsp;&nbsp;<a href="mailto: akaradigital.era@gmail.com"> akaradigital.era@gmail.com, </a>
+												</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+							
+							<div class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay="400ms">
+                                <div class="footer-widget-two__column footer-widget-two__contact">
+                                    <div class="footer-widget-two__title-box">
+                                        <h3 class="footer-widget-two__title">Locate Us</h3>
+                                    </div>
+									<iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d7780.513201794091!2d77.6483432877772!3d12.826688211053517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sNo.%20222%2F1%2C%20Maragondana%20Halli%2C%20Near%20G%20K%20Meadows%20Apartments%2C%20Electronic%20City%20Phase%201%2C%20Bengaluru%2C%20Karnataka%20-%20560105!5e0!3m2!1sen!2sin!4v1780984053820!5m2!1sen!2sin"  width="350" height="200" style="border-radius:5px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+									
+                                  
+                                </div>
+                            </div>
+							
+							
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-footer-two__bottom">
+                <div class="container">
+                    <div class="main-footer-two__bottom-inner">
+                        <p class="main-footer-two__bottom-text">Copyright © 2026 Akara-Digital All Rights Reserved
+                        </p>
+                        <div class="site-footer-two__social">
+                            <a href="https://www.facebook.com/share/18Xgt7jEAX/"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/akara_digital?utm_source=qr&igsh=MTNmc3c2cWllOTJjOA=="><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/company/akara-digital/"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://x.com/meenaislucky"><i class="fa-brands fa-x-twitter"></i></a>
+							
+							                            <a href="www.youtube.com/@AkaRaDigital">    <i class="fab fa-youtube"></i>
+</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Main Footer End -->
+
+
+
+
+
+
+        <!-- Color Palate / Color Switcher -->
+        <div class="color-palate">
+           
+            <div class="color-palate-inner">
+                <div class="color-palate-head">
+                    <h6>Choose Options</h6>
+                </div>
+                <!-- Colors -->
+                <div class="various-color clearfix">
+                    <h6>Multiple Colors</h6><br>
+                    <div class="colors-list">
+                        <span class="palate default-color active"
+                            data-theme-file="css/color-themes/default-color.css"></span>
+                        <span class="palate blue-color" data-theme-file="css/color-themes/blue-color.css"></span>
+                        <span class="palate brown-color" data-theme-file="css/color-themes/brown-color.css"></span>
+                        <span class="palate green-color" data-theme-file="css/color-themes/green-color.css"></span>
+                        <span class="palate orange-color" data-theme-file="css/color-themes/orange-color.css"></span>
+                        <span class="palate purple-color" data-theme-file="css/color-themes/purple-color.css"></span>
+                        <span class="palate teal-color" data-theme-file="css/color-themes/teal-color.css"></span>
+                        <span class="palate yellow-color" data-theme-file="css/color-themes/yellow-color.css"></span>
+                    </div>
+                </div>
+                <h6>RTL Version</h6>
+                <ul class="rtl-version option-box">
+                    <li class="rtl">RTL Version</li>
+                    <li>LTR Version</li>
+                </ul>
+                <h6>Boxed Version</h6>
+                <ul class="box-version option-box">
+                    <li class="box">Boxed</li>
+                    <li>Full width</li>
+                </ul>
+                <h6>Want Sticky Header</h6>
+                <ul class="header-version option-box">
+                    <li class="box">No</li>
+                    <li>Yes</li>
+                </ul>
+                <h6>Dark Verion</h6>
+                <ul class="dark-version option-box">
+                    <li class="box">Yes</li>
+                    <li>No</li>
+                </ul>
+                <div class="purchase-box">
+                    <p>You will find much more options for colors and styling in admin panel. This color picker is used
+                        only for demonstation purposes.</p>
+                    <a href="#" class="purchase-box__btn">buy now</a>
+                </div>
+            </div>
+        </div>
+        <!-- End Color Palate / Color Switcher -->
+
+        <!-- Search Popup -->
+        <div class="search-popup">
+            <div class="color-layer"></div>
+            <button class="close-search"><span class="far fa-times fa-fw"></span></button>
+            <form method="post" action="blog.html">
+                <div class="form-group">
+                    <input type="search" name="search-field" value="" placeholder="Search Here" required="">
+                    <button type="submit"><i class="far fa-search fa-fw"></i></button>
+                </div>
+            </form>
+        </div>
+        <!-- End Search Popup -->
+
+    </div>
+    <!-- End PageWrapper -->
+
+    <!-- Scroll To Top -->
+    <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fas fa-arrow-up fa-fw"></span></div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    new Swiper(".bannerSlider", {
+        loop: true,
+        autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        }
+    });
+});
+</script>
+
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/jquery.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/01-bootstrap.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/02-nice-select.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/03-color-settings.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/04-owl.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/05-jarallax.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/06-isotope.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/07-wow.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/08-validate.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/09-appear.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/10-swiper.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/11-jquery.easing.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/12-gsap.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/13-odometer.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/14-tilt.jquery.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/15-magnific-popup.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/16-jquery-ui.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/17-ScrollTrigger.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/18-SplitText.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/19-gsap.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/20-countdown.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/21-marquee.min.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/22-jquery.circleType.js"></script>
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/23-jquery.lettering.min.js"></script>
+
+    <script src="https://akaradigital.com/wp-content/themes/akara/js/script.js"></script>
+
+
+    <!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+    <!--[if lt IE 9]><script src="https://akaradigital.com/wp-content/themes/akara/js/respond.js"></script><![endif]-->
+
+</body>
+
+</html>
+
